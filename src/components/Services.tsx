@@ -1,4 +1,4 @@
-import { Activity, Sparkles, Smile, Layers, Shield, Heart, ArrowRight } from "lucide-react";
+import { Activity, Sparkles, AlignCenterHorizontal, Layers, Shield, Heart, ArrowRight } from "lucide-react";
 import styles from "./Services.module.css";
 
 const SERVICES_DATA = [
@@ -13,7 +13,7 @@ const SERVICES_DATA = [
     description: "Get a brighter, stain-free smile with our premium scaling, polishing, and professional teeth whitening treatments.",
   },
   {
-    icon: <Smile size={24} />,
+    icon: <AlignCenterHorizontal size={24} />,
     title: "Orthodontics / Braces",
     description: "Correct misaligned teeth and bite issues with our advanced metallic, ceramic, and invisible braces options.",
   },
