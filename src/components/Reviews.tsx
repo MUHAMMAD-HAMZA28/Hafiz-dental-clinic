@@ -3,22 +3,22 @@ import styles from "./Reviews.module.css";
 
 const TESTIMONIALS = [
   {
-    name: "Muhammad Ali",
-    avatar: "MA",
+    name: "Hafiz Muhammad Haseeb",
+    avatar: "H",
     rating: 5,
-    comment: "I had a severe toothache and visited Hafiz Dental Clinic for a root canal. The procedure was completely pain-free, and the dentist explained everything clearly. Excellent service and clean clinic!",
+    comment: "I had a great experience at this dental clinic. The staff was welcoming, the environment was hygienic, and the dentist was extremely skilled and patient.",
   },
   {
-    name: "Ayesha Khan",
-    avatar: "AK",
+    name: "Abdul Rahman",
+    avatar: "A",
     rating: 5,
-    comment: "Got my scaling and polishing done here. The results were fantastic, and their charges are very reasonable compared to other clinics on Walton Road. Very satisfied!",
+    comment: "He is a very competent doctor. I'm very satisfied with him n also recommend all of you.",
   },
   {
-    name: "Zainab Fatima",
-    avatar: "ZF",
+    name: "Bushra Rizwan",
+    avatar: "B",
     rating: 5,
-    comment: "Dr. Hafiz is very professional and patient. He did my brother's orthodontic braces treatment, and we've seen amazing progress in just a few months. Highly recommended!",
+    comment: "He is good dentist and orthodontist. Highly recommended.",
   },
 ];
 
