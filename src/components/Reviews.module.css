@@ -1,0 +1,190 @@
+.reviewsSection {
+  background: linear-gradient(135deg, var(--bg-light) 0%, #f0f7f7 100%);
+  position: relative;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.summaryCard {
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-premium);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.summaryTitle {
+  font-size: 1.5rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.ratingBig {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.starsLarge {
+  display: flex;
+  color: var(--accent);
+  gap: 4px;
+}
+
+.totalReviewsText {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.googleLogo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-medium);
+  border-top: 1px solid var(--border-color);
+  width: 100%;
+  padding-top: 20px;
+  justify-content: center;
+}
+
+.googleColors {
+  display: inline-flex;
+}
+
+.googleG { color: #4285F4; }
+.googleO1 { color: #EA4335; }
+.googleO2 { color: #FBBC05; }
+.googleG2 { color: #4285F4; }
+.googleL { color: #34A853; }
+.googleE { color: #EA4335; }
+
+/* Review Bar Chart */
+.barContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.barRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.barLabel {
+  font-size: 0.85rem;
+  color: var(--text-medium);
+  width: 12px;
+  font-weight: 600;
+}
+
+.barOuter {
+  flex-grow: 1;
+  height: 8px;
+  background-color: #f1f5f9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barInner {
+  height: 100%;
+  background-color: var(--accent);
+  border-radius: 4px;
+}
+
+/* Reviews List Grid */
+.reviewsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.testimonialCard {
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: var(--transition-smooth);
+}
+
+.testimonialCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.testimonialHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.patientInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #e0f2fe;
+  color: var(--secondary);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-outfit), sans-serif;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+}
+
+.verified {
+  font-size: 0.75rem;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.starsSmall {
+  display: flex;
+  color: var(--accent);
+}
+
+.comment {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-medium);
+  font-style: italic;
+}
+
+@media (max-width: 992px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
